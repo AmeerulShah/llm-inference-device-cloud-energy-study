@@ -1,0 +1,12 @@
+{
+ "additive_model_MAPE_pct": 1.6049786406587134,
+ "additive_n": 81,
+ "xgboost_heldout_MAPE_pct": 6.654485450385559,
+ "xgboost_heldout_R2_log": 0.9969797631452768,
+ "knn_heldout_MAPE_pct": 90.26498249071886,
+ "knn_heldout_R2_log": 0.7477984933270649,
+ "ridge_heldout_MAPE_pct": 83.8182891975275,
+ "ridge_heldout_R2_log": 0.7657317078712003,
+ "random_forest_heldout_MAPE_pct": 19.035000064303713,
+ "random_forest_heldout_R2_log": 0.9798639086787186
+}

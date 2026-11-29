@@ -1,0 +1,43 @@
+trace,task,pick,option,E_J,T_s,Q,predicted_option,regret_E_pct,same
+azure2024_chat,chat,min_energy_at_cloud_quality,Qwen2.5-7B-Instruct-8bit,192.88185885078366,6.835990286843868,0.8049999999999999,Qwen2.5-7B-Instruct-8bit,0.0,True
+azure2024_chat,chat,max_quality,Qwen2.5-14B-Instruct-8bit,413.13286139996717,14.785934579010549,0.8674999999999999,Qwen2.5-14B-Instruct-8bit,0.0,True
+azure2024_chat,chat,knee,cloud,69.40641893153897,2.434921696728949,0.7775000000000001,cloud,0.0,True
+azure2024_chat,chat,min_EDP,Qwen2.5-0.5B-Instruct-4bit,12.961041327889431,0.5289350813694758,0.3425,Qwen2.5-0.5B-Instruct-4bit,0.0,True
+azure2024_chat,chat,random_any_variant,uniform over 24,114.69872725906323,4.04312551176339,0.6345833333333333,,,
+azure2024_chat,chat,random_at_cloud_quality,uniform over 4,286.1319747922279,9.938589314734994,0.825,,,
+azure2024_chat,chat,cloud_reference,cloud (h100_load64),69.40641893153897,2.434921696728949,0.7775000000000001,,,
+azure2024_code,code,min_energy_at_cloud_quality,cloud,54.58450666674801,0.8327546382226912,0.6829268292682927,cloud,0.0,True
+azure2024_code,code,max_quality,Qwen2.5-7B-Instruct-8bit,191.0392971700053,5.933484194945708,0.8292682926829268,Qwen2.5-7B-Instruct-8bit,0.0,True
+azure2024_code,code,knee,cloud,54.58450666674801,0.8327546382226912,0.6829268292682927,cloud,0.0,True
+azure2024_code,code,min_EDP,Qwen2.5-0.5B-Instruct-4bit,12.229590764263346,0.42767960606287453,0.274390243902439,Qwen2.5-0.5B-Instruct-4bit,0.0,True
+azure2024_code,code,random_any_variant,uniform over 23,108.08875899231535,3.375682174978075,0.5267762460233298,,,
+azure2024_code,code,random_at_cloud_quality,uniform over 6,190.67615604092418,5.87839488861393,0.7489837398373984,,,
+azure2024_code,code,cloud_reference,cloud (h100_load64),54.58450666674801,0.8327546382226912,0.6829268292682927,,,
+burstgpt,chat,min_energy_at_cloud_quality,Qwen2.5-7B-Instruct-8bit,75.74225866121033,2.9727606576077212,0.8049999999999999,Qwen2.5-7B-Instruct-8bit,0.0,True
+burstgpt,chat,max_quality,Qwen2.5-14B-Instruct-4bit,115.77709524776,4.089788318050674,0.8500000000000001,Qwen2.5-14B-Instruct-4bit,0.0,True
+burstgpt,chat,knee,cloud,26.1987304965367,1.2125324396991004,0.7775000000000001,cloud,0.0,True
+burstgpt,chat,min_EDP,Qwen2.5-0.5B-Instruct-4bit,4.869544063766969,0.22564758519206418,0.3425,Qwen2.5-0.5B-Instruct-4bit,0.0,True
+burstgpt,chat,random_any_variant,uniform over 23,36.951939483798654,1.447135032872687,0.6244565217391304,,,
+burstgpt,chat,random_at_cloud_quality,uniform over 3,89.55885733004425,3.3753601673770794,0.8108333333333334,,,
+burstgpt,chat,cloud_reference,cloud (h100_load64),26.1987304965367,1.2125324396991004,0.7775000000000001,,,
+copilot2026,agent,min_energy_at_cloud_quality,gemma-3-4b-it-8bit,279.8440764912012,11.256583062212119,0.6829268292682927,gemma-3-4b-it-8bit,0.0,True
+copilot2026,agent,max_quality,Qwen2.5-7B-Instruct-8bit,607.3364570463453,21.77130269820058,0.8292682926829268,Qwen2.5-7B-Instruct-8bit,0.0,True
+copilot2026,agent,knee,gemma-3-1b-it-8bit,77.28542660585396,3.211299440012761,0.4024390243902439,gemma-3-1b-it-8bit,0.0,True
+copilot2026,agent,min_EDP,gemma-3-1b-it-4bit,65.05840051994454,2.5537352763461167,0.2073170731707317,gemma-3-1b-it-4bit,0.0,True
+copilot2026,agent,random_any_variant,uniform over 23,359.96552889226183,12.87438721763225,0.5267762460233298,,,
+copilot2026,agent,random_at_cloud_quality,uniform over 6,600.6630257069296,20.97487605848654,0.7489837398373984,,,
+copilot2026,agent,cloud_reference,cloud (h100_load64),217.6776608645189,6.73524829908067,0.6829268292682927,,,
+tracelab_claude,agent,min_energy_at_cloud_quality,gemma-3-4b-it-8bit,288.54339651005466,11.1212570115088,0.6829268292682927,gemma-3-4b-it-8bit,0.0,True
+tracelab_claude,agent,max_quality,Qwen2.5-7B-Instruct-8bit,659.941047359186,22.763431970800394,0.8292682926829268,Qwen2.5-7B-Instruct-8bit,0.0,True
+tracelab_claude,agent,knee,gemma-3-1b-it-8bit,78.49324749167288,3.1272665853890604,0.4024390243902439,gemma-3-1b-it-8bit,0.0,True
+tracelab_claude,agent,min_EDP,gemma-3-1b-it-4bit,67.72510077905372,2.5698638939820873,0.2073170731707317,gemma-3-1b-it-4bit,0.0,True
+tracelab_claude,agent,random_any_variant,uniform over 23,404.9030376591391,13.971200229727959,0.5267762460233298,,,
+tracelab_claude,agent,random_at_cloud_quality,uniform over 6,671.3345118011249,22.60695156812392,0.7489837398373984,,,
+tracelab_claude,agent,cloud_reference,cloud (h100_load64),227.99394653291807,7.273556227886782,0.6829268292682927,,,
+tracelab_codex,agent,min_energy_at_cloud_quality,gemma-3-4b-it-8bit,356.7144683714398,13.033955287876868,0.6829268292682927,gemma-3-4b-it-8bit,0.0,True
+tracelab_codex,agent,max_quality,Qwen2.5-7B-Instruct-8bit,815.5665798061789,27.154068309688213,0.8292682926829268,Qwen2.5-7B-Instruct-8bit,0.0,True
+tracelab_codex,agent,knee,cloud,256.9443907090288,6.807436857439867,0.6829268292682927,gemma-3-1b-it-8bit,-63.15864927235979,False
+tracelab_codex,agent,min_EDP,gemma-3-1b-it-4bit,84.18460298031628,3.0727284315465506,0.2073170731707317,gemma-3-1b-it-4bit,0.0,True
+tracelab_codex,agent,random_any_variant,uniform over 23,499.5600603495427,16.62044445604929,0.5267762460233298,,,
+tracelab_codex,agent,random_at_cloud_quality,uniform over 6,834.5794418446799,27.1851267485559,0.7489837398373984,,,
+tracelab_codex,agent,cloud_reference,cloud (h100_load64),256.9443907090288,6.807436857439867,0.6829268292682927,,,

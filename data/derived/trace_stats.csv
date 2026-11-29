@@ -1,0 +1,7 @@
+trace,task,requests,median_prompt,p90_prompt,median_output,fits_32k_pct,fits_8k_pct,cached_share_pct,output_share_of_tokens_pct
+azure2024,chat,27303999,934,3835,41,100.0,100.0,0.0,6.07
+azure2024,code,16803695,1936,6295,8,100.0,100.0,0.0,0.9
+burstgpt,chat,10144565,269,1076,18,100.0,99.9,0.0,14.14
+copilot2026,agent,9055169,57121,135977,176,26.7,1.5,85.7,0.77
+tracelab_claude,agent,305445,147631,543072,362,6.8,0.1,95.2,0.37
+tracelab_codex,agent,360008,123715,208470,190,6.4,0.3,96.2,0.3

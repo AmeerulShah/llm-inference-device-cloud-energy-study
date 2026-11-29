@@ -1,0 +1,20 @@
+{
+ "decode_J_per_token_LOVO_MAPE_pct": 7.359886686277816,
+ "decode_J_per_token_coef": [
+  0.0829088750440818,
+  0.05152188252658871,
+  0.019592533010882277,
+  0.029970535532860915
+ ],
+ "decode_J_per_token_inSample_MAPE_pct": 6.9218657082610076,
+ "prefill_J_LOVO_MAPE_pct": 10.222291791797472,
+ "prefill_J_coef": [
+  4.018110901622441,
+  4.510360599815808,
+  0.11220859239282141,
+  0.0
+ ],
+ "prefill_J_inSample_MAPE_pct": 9.862884807551893,
+ "combo_from_global_fit_MAPE_pct": 8.196217433539301,
+ "n_variants": 31
+}
