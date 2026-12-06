@@ -1,6 +1,6 @@
 # LLM inference device-cloud energy study
 
-Code and data for the paper *Break-Even Concurrency for Energy-Efficient Large Language Model Inference: When Does On-Device Execution Beat the Data Center at Equal Quality?* by Ameerul Ali Shah Pattan. The study measures the energy, latency and answer quality of 35 variants of 15 open LLMs on an Apple M4 Pro laptop, calibrates the laptop's on-chip energy counters to whole-system energy, and compares every device option at equal quality with measured cloud GPU energy curves on six public production traces of chat, code and agent requests.
+Code and data for a study of break-even cloud concurrency and energy-aware placement of large language model (LLM) inference between personal devices and the data center, by Ameerul Ali Shah Pattan. The study measures the energy, latency and answer quality of 35 variants of 15 open LLMs on an Apple M4 Pro laptop, calibrates the laptop's on-chip energy counters to whole-system energy, compares every device option at equal quality with measured cloud GPU energy curves on six public production traces of chat, code and agent requests, and evaluates a load-aware placement rule against device-first and cloud-only deployment.
 
 ## What is here
 
@@ -22,6 +22,7 @@ Code and data for the paper *Break-Even Concurrency for Energy-Efficient Large L
 | `analysis/policy.py` | Device and cloud energy, latency and quality per request; equal-quality placement policy |
 | `analysis/verdict.py`, `analysis/robustness.py`, `analysis/request_map.py`, `analysis/same_model.py`, `analysis/extensions.py`, `analysis/moe.py` | Main results: savings per request class with bootstrap intervals, Monte Carlo over cloud inputs, break-even by request shape, same-model break-even |
 | `analysis/pareto.py`, `analysis/code_latency.py`, `analysis/quality_stats.py`, `analysis/runtime_compare.py`, `analysis/trace_stats.py` | Configuration choice without measurement, code-completion latency, paired bootstrap of quality, runtime comparison, trace statistics |
+| `analysis/device_first.py`, `analysis/devfirst_tables.py` | Load-aware placement against device-first and cloud-only deployment (savings table and its numbers) |
 | `analysis/export_f.py`, `analysis/live_replay.py` | Live-replay request list and its evaluation |
 | `analysis/score_humaneval.py` | Runs HumanEval unit tests on generated code (run it in an isolated sandbox) |
 | `analysis/paper_numbers.py`, `analysis/figures.py`, `analysis/graphical_abstract.py` | Every number, table and figure in the paper |
@@ -73,11 +74,12 @@ python analysis/robustness.py data/derived $T
 python analysis/request_map.py data/derived && python analysis/same_model.py data/derived data/cloud_mlenergy
 python analysis/extensions.py data/derived data/cloud_mlenergy && python analysis/moe.py data/derived data/cloud_mlenergy
 python analysis/pareto.py data/derived data/model_configs data/raw $T
+python analysis/device_first.py data/derived data/derived/devfirst.csv $T
 python analysis/code_latency.py data/derived data/traces/reduced/azure2024_code.csv.gz data/raw
 python analysis/quality_stats.py data/derived data/raw
 python analysis/runtime_compare.py data/derived data/raw/llamacpp_blockB.jsonl
 python analysis/live_replay.py data/derived data/raw/blockF.jsonl
-mkdir -p paper/tables paper/figs && python analysis/paper_numbers.py data/derived paper && python analysis/figures.py data/derived paper/figs
+mkdir -p paper/tables paper/figs && python analysis/paper_numbers.py data/derived paper && python analysis/figures.py data/derived paper/figs && python analysis/devfirst_tables.py data/derived/devfirst.csv paper
 ```
 
 Absolute paths in the raw records are shortened to `$PROJ` (the repository root on the measuring machine).
