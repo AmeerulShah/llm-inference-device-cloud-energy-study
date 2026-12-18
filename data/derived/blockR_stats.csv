@@ -1,0 +1,4 @@
+variant,n,j_per_token_mean,sd,cv_pct,ci95_lo,ci95_hi,median,tps_mean,power
+Meta-Llama-3.1-8B-Instruct-4bit,30,0.492,0.0172,3.49,0.4861,0.4981,0.488,54.4,AC
+Qwen2.5-7B-Instruct-4bit,30,0.469,0.0175,3.72,0.4628,0.4753,0.4674,57.3,AC
+gpt-oss-20b-MXFP4-Q8,30,0.379,0.0258,6.81,0.3707,0.3886,0.3736,74.0,AC

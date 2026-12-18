@@ -33,6 +33,19 @@ Code and data for a study of break-even cloud concurrency and energy-aware place
 
 The reduced traces (`traces_reduced.tar`, 600 MB) are archived with this code on Zenodo (DOI in the paper's data-availability statement).
 
+## Break-even, measured-only, repetition and network analyses
+
+| Path | Contents |
+|---|---|
+| `bench/block_r.py`, `analysis/block_r_stats.py`, `data/raw/blockR.jsonl` | 30-repetition replication of the headline device measurements and its statistics (medians, 95% intervals) |
+| `analysis/breakeven.py` | Break-even cloud concurrency per device class, from measured curves only |
+| `analysis/load_mlenergy.py` | Measured H100 and B200 energy curves from the ML.ENERGY Benchmark v3 (fetched with your own Hugging Face token, not redistributed) |
+| `analysis/measured_only.py` | Placement results using measured quantities only |
+| `analysis/wire_bytes.py`, `analysis/run_wire.sh`, `analysis/run_wire_mlx.sh` | Network bytes of streamed and non-streamed responses (llama.cpp and MLX servers) |
+| `analysis/network_sensitivity.py`, `analysis/network_table.py` | Effect of measured network bytes on the break-even, and its table |
+| `data/derived/devices_phone_cai2026.csv` | Published phone system-on-chip energy points used as an independent cross-check (source cited in the article) |
+| `data/derived/` (new CSVs and `network_table.tex`) | Derived results used in the figures and tables |
+
 ## Inputs
 
 | Input | Source | License |
